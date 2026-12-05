@@ -28,6 +28,8 @@ spec:
           env:
             - name: BETTER_AUTH_URL
               value: https://hotel.qros.pramothsgp.me
+            - name: MAIN_URL
+              value: https://admin.qros.pramothsgp.me
             - name: ADMIN_EMAILS
               value: "pramothsgp@gmail.com,skyendinnovations@gmail.com"
             - name: DATABASE_URL
